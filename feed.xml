@@ -3,12 +3,172 @@
     <title>Elaan News</title>
     <link href="https://elaannews.in/feed.xml" rel="self" />
     <link href="https://elaannews.in" />
-    <updated>२०२६-१२-१३T१८:३३:३५+०५:३०</updated>
+    <updated>२०२६-१२-१४T१३:२९:२१+०५:३०</updated>
     <author>
         <name>Sayyed Moinuddin</name>
     </author>
     <id>https://elaannews.in</id>
 
+    <entry>
+        <title>टेक का &#x27;ब्लैक मंडे&#x27;: Microsoft Azure आउटेज से IndiGo की 281 उड़ानें रद्द, WhatsApp-Instagram-Facebook भी ठप — 14 दिसंबर 2026</title>
+        <author>
+            <name>Sayyed Moinuddin</name>
+        </author>
+        <link href="https://elaannews.in/microsoft-azure-outage-indigo-281-flights-cancelled-meta-outage/"/>
+        <id>https://elaannews.in/microsoft-azure-outage-indigo-281-flights-cancelled-meta-outage/</id>
+        <media:content url="https://elaannews.in/media/posts/169/meta-instagram-whatsapp-stops.webp" medium="image" />
+            <category term="व्यापार"/>
+            <category term="विशेष"/>
+            <category term="विदेश"/>
+            <category term="भारत"/>
+            <category term="टेक्नोलॉजी"/>
+
+        <updated>२०२६-१२-१४T१३:२९:२१+०५:३०</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://elaannews.in/media/posts/169/meta-instagram-whatsapp-stops.webp" alt="" />
+                    एक दिन में दो बड़े टेक संकट सोमवार, 14 दिसंबर 2026 का दिन भारत और दुनिया के लाखों लोगों के लिए एक बड़े तकनीकी संकट के रूप में सामने आया। एक तरफ Microsoft Azure की वैश्विक क्लाउड सेवा ठप होने से भारत की सबसे बड़ी&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://elaannews.in/media/posts/169/meta-instagram-whatsapp-stops.webp" class="type:primaryImage" alt="" /></p>
+                <h2>एक दिन में दो बड़े टेक संकट</h2>
+<p>सोमवार, 14 दिसंबर 2026 का दिन भारत और दुनिया के लाखों लोगों के लिए एक बड़े <strong>तकनीकी संकट</strong> के रूप में सामने आया। एक तरफ <strong>Microsoft Azure</strong> की वैश्विक क्लाउड सेवा ठप होने से भारत की सबसे बड़ी एयरलाइन <strong>IndiGo</strong> की <strong>281 से अधिक उड़ानें रद्द</strong> हो गईं और हजारों यात्री एयरपोर्ट पर फंसे रहे। वहीं दूसरी तरफ, उसी दिन <strong>Meta</strong> के तीनों प्रमुख प्लेटफॉर्म <strong>WhatsApp, Instagram और Facebook</strong> भी बड़े पैमाने पर ठप हो गए।</p>
+<p>यह महज एक संयोग नहीं था यह दिन दुनिया को यह याद दिलाने के लिए काफी था कि हम कितनी गहराई से <strong>क्लाउड टेक्नोलॉजी और डिजिटल प्लेटफॉर्म्स</strong> पर निर्भर हो चुके हैं। आइए जानते हैं इस पूरे 'टेक ब्लैकआउट' की पूरी कहानी।</p>
+<hr>
+<h2>Microsoft Azure आउटेज: कब, कैसे और क्यों हुआ?</h2>
+<h3>आउटेज की शुरुआत रविवार रात से</h3>
+<p><strong>Microsoft Azure</strong> की यह तकनीकी खराबी रविवार, 13 दिसंबर 2026 को रात करीब <strong>11 बजे IST (17:30 UTC)</strong> से शुरू हुई। Microsoft के अनुसार, समस्या उनके <strong>Host Agent (RDAgent)</strong> नामक सॉफ्टवेयर कंपोनेंट में आई, जो Azure Storage के सर्वर्स को मैनेज करता है।</p>
+<p>यह सॉफ्टवेयर अचानक बंद होने लगा या स्टार्ट होने में विफल रहा। इसके कारण सर्वर्स <strong>"अनहेल्दी स्टेट"</strong> में चले गए और स्टोरेज रिक्वेस्ट प्रोसेस करना बंद हो गया। Microsoft ने बताया कि इसमें <strong>मेमोरी करप्शन</strong> के संकेत भी मिले और संभवतः किसी हालिया <strong>सॉफ्टवेयर या कॉन्फिगरेशन बदलाव</strong> के कारण यह समस्या उत्पन्न हुई।</p>
+<h3>कितने बड़े पैमाने पर हुआ असर?</h3>
+<p>यह आउटेज <strong>37 Azure इंफ्रास्ट्रक्चर रीजन्स</strong> को प्रभावित करने वाला था। इससे प्रभावित सेवाओं में शामिल थे:</p>
+<ul>
+<li><strong>Virtual Machine Scale Sets</strong></li>
+<li><strong>Azure Key Vault</strong></li>
+<li><strong>Azure App Services</strong></li>
+<li><strong>Azure Data Explorer</strong></li>
+<li><strong>SQL Database और MySQL</strong></li>
+</ul>
+<p>Microsoft ने स्पष्ट किया <em>"यह कोई साइबर हमला नहीं है और ग्राहकों का डेटा खोने का कोई खतरा नहीं है।"</em> कंपनी ने कहा कि उन्होंने समस्या की पहचान कर ली है और उसे फैलने से रोक दिया है।</p>
+<hr>
+<h2>IndiGo की 281 उड़ानें रद्द हजारों यात्री फंसे</h2>
+<h3>कैसे प्रभावित हुई IndiGo?</h3>
+<p><strong>IndiGo</strong> अपनी <strong>रिजर्वेशन और ऑपरेशन सिस्टम</strong> के लिए Microsoft के क्लाउड इंफ्रास्ट्रक्चर पर निर्भर है। जैसे ही Azure ठप हुआ, IndiGo के सिस्टम भी क्रैश हो गए। सोमवार सुबह 2 बजे ही एयरलाइन ने सोशल मीडिया पर सूचना दी कि उनकी सेवाएं प्रभावित हो रही हैं।</p>
+<h3>रद्द उड़ानों का आंकड़ा</h3>
+<div class="flex flex-col w-full overflow-hidden rounded-lg border border-gray-warm-4">
+<div class="flex flex-col flex-1 min-h-0 relative" dir="ltr">
+<div class="flex-1 w-full min-h-0" data-radix-scroll-area-viewport="">
+<div>
+<table class="w-full my-0">
+<thead>
+<tr class="group">
+<th class="py-2.5 px-4 border-r last:border-r-0 border-b border-gray-warm-4 text-sm text-left">शहर</th>
+<th class="py-2.5 px-4 border-r last:border-r-0 border-b border-gray-warm-4 text-sm text-left">रद्द उड़ानें</th>
+</tr>
+</thead>
+<tbody>
+<tr class="group">
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">दिल्ली</td>
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">90 (45 आगमन + 45 प्रस्थान)</td>
+</tr>
+<tr class="group">
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">मुंबई</td>
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">50+</td>
+</tr>
+<tr class="group">
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">हैदराबाद</td>
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">प्रभावित</td>
+</tr>
+<tr class="group">
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">कोलकाता</td>
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">प्रभावित</td>
+</tr>
+<tr class="group">
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">बेंगलुरु</td>
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">प्रभावित</td>
+</tr>
+<tr class="group">
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">चेन्नई</td>
+<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">38</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<p>कुल मिलाकर <strong>281 से अधिक उड़ानें रद्द</strong> हुईं और <strong>870 से अधिक उड़ानें देरी</strong> से चलीं। यह IndiGo की कुल दैनिक उड़ानों (2,200+) का करीब <strong>12 प्रतिशत</strong> था।</p>
+<h3>एयरपोर्ट पर यात्रियों का हाल</h3>
+<p>एयरपोर्ट पर लंबी-लंबी कतारें लग गईं। यात्री घंटों इंतजार करते रहे। एक यात्री ने कहा <em>"हम बस इंतजार कर रहे हैं। IndiGo का कोई जवाब नहीं दे रहा।"</em> कई यात्रियों ने सोशल मीडिया पर अपनी परेशानी साझा की।</p>
+<h3>IndiGo ने क्या किया?</h3>
+<p>IndiGo ने प्रभावित यात्रियों को दो विकल्प दिए:</p>
+<ol>
+<li><strong>पूरा रिफंड</strong> (Full Refund)</li>
+<li><strong>उसी रूट पर मुफ्त री-शेड्यूलिंग</strong> (Free Rescheduling)</li>
+</ol>
+<p>एयरलाइन ने यात्रियों से अनुरोध किया कि वे एयरपोर्ट जाने से पहले अपनी <strong>वेबसाइट या मोबाइल ऐप</strong> पर फ्लाइट स्टेटस जरूर चेक करें। सुबह 6:55 बजे IndiGo ने घोषणा की कि उनके सिस्टम धीरे-धीरे सामान्य हो रहे हैं।</p>
+<h3>सरकार की प्रतिक्रिया</h3>
+<p><strong>नागरिक उड्डयन मंत्रालय</strong> ने X (ट्विटर) पर लिखा <em>"Microsoft Azure सेवा बाधा के कारण IndiGo की लगभग 12% उड़ानें रद्द हुईं। IndiGo ने प्रभावित यात्रियों को सूचित कर दिया है। सिस्टम वापस ऑनलाइन है और सेवाएं सामान्य हो रही हैं।"</em> मंत्रालय ने यह भी सुनिश्चित किया कि रद्द उड़ानों के लिए <strong>पूरा रिफंड</strong> दिया जाएगा।</p>
+<hr>
+<h2>Meta का बड़ा आउटेज WhatsApp, Instagram, Facebook एक साथ ठप</h2>
+<h3>उसी दिन Meta भी डाउन</h3>
+<p>जब लोग IndiGo की उड़ान रद्द होने की खबर शेयर करने के लिए WhatsApp खोलने लगे, तो पता चला कि <strong>WhatsApp भी काम नहीं कर रहा!</strong> सोमवार सुबह <strong>Meta</strong> के तीनों प्रमुख प्लेटफॉर्म WhatsApp, Instagram और Facebook पर बड़े पैमाने पर तकनीकी खराबी आ गई।</p>
+<h3>कहाँ-कहाँ हुई समस्या?</h3>
+<p><strong>Downdetector</strong> के आंकड़ों के अनुसार:</p>
+<ul>
+<li><strong>WhatsApp</strong> करीब <strong>1,500 यूजर्स</strong> ने समस्याएं रिपोर्ट कीं</li>
+<li><strong>Instagram</strong> <strong>1,000 से अधिक</strong> यूजर्स प्रभावित</li>
+<li><strong>Facebook</strong> करीब <strong>120 रिपोर्ट्स</strong></li>
+</ul>
+<p>यह समस्या <strong>अमेरिका, भारत, स्पेन, इंडोनेशिया और लैटिन अमेरिका</strong> के यूजर्स को प्रभावित करने वाली थी। यूजर्स ने बताया कि:</p>
+<ul>
+<li>मैसेज और फोटो <strong>सेंड नहीं हो रहे</strong></li>
+<li><strong>फीड और स्टोरीज लोड नहीं</strong> हो रहीं</li>
+<li>ऐप्स <strong>खुल ही नहीं रहे</strong></li>
+</ul>
+<h3>Meta ने क्या कहा?</h3>
+<p>Meta ने आधिकारिक बयान जारी कर कहा <em>"हम जानते हैं कि कुछ यूजर्स को हमारी सेवाओं तक पहुंचने में दिक्कत हो रही है। हम जल्द से जल्द सेवाएं बहाल करने की कोशिश कर रहे हैं।"</em> कंपनी ने असुविधा के लिए <strong>माफी</strong> भी मांगी।</p>
+<h3>सोशल मीडिया पर मीम्स की बाढ़</h3>
+<p>जब WhatsApp और Instagram ठप हुए, तो लोगों ने <strong>X (ट्विटर)</strong> पर मीम्स की बाढ़ ला दी। "Is it just me?" जैसे ट्रेंड्स वायरल हो गए। लोगों ने मजाक में कहा <em>"WhatsApp बंद है तो पता चला कि X अभी भी जिंदा है!"</em></p>
+<hr>
+<h2>दोनों आउटेज में क्या है कनेक्शन?</h2>
+<p>यह एक महत्वपूर्ण सवाल है क्या Microsoft Azure और Meta का आउटेज एक-दूसरे से जुड़े थे? <strong>नहीं</strong>, दोनों अलग-अलग कारणों से हुए। लेकिन दोनों ने एक ही दिन एक साथ होकर यह साबित कर दिया कि:</p>
+<blockquote>
+<p><strong>"आज की दुनिया में कुछ मुट्ठी भर टेक कंपनियों पर हमारी निर्भरता कितनी खतरनाक हो सकती है।"</strong></p>
+</blockquote>
+<p>Microsoft Azure दुनिया के सबसे बड़े <strong>क्लाउड कंप्यूटिंग प्लेटफॉर्म्स</strong> में से एक है। जब यह ठप होता है, तो एयरलाइंस, बैंक, अस्पताल और सरकारी सेवाएं सब प्रभावित होती हैं। इसी तरह Meta के प्लेटफॉर्म्स पर दुनिया के <strong>3 अरब से अधिक लोग</strong> निर्भर हैं।</p>
+<hr>
+<h2>Microsoft की रिकवरी कितनी जल्दी हुई?</h2>
+<p>Microsoft ने तेजी से काम करते हुए बताया कि:</p>
+<ul>
+<li><strong>80% प्रभावित वर्चुअल मशीनें</strong> कुछ घंटों में ठीक हो गईं</li>
+<li>दोपहर तक <strong>99.99% सिस्टम</strong> वापस ऑनलाइन हो गए</li>
+<li>IndiGo ने सुबह 7:30 बजे घोषणा की कि उनकी सेवाएं सामान्य हो रही हैं</li>
+</ul>
+<p>Microsoft ने कहा <em>"हमने समस्या की पहचान कर ली है, उसे फैलने से रोक दिया है और सेवाएं बहाल कर रहे हैं। ग्राहकों को सुधार दिख रहा है।"</em></p>
+<hr>
+<h2>यह पहली बार नहीं क्लाउड आउटेज का इतिहास</h2>
+<p><strong>Economic Times</strong> के अनुसार, यह पहली बार नहीं है जब किसी बड़े टेक आउटेज ने भारत को प्रभावित किया हो। इससे पहले <strong>Cloudflare आउटेज</strong> ने इंटरनेट को ठप कर दिया था। ये घटनाएं बार-बार यह सवाल उठाती हैं:</p>
+<ul>
+<li>क्या हमें <strong>एक ही क्लाउड प्रोवाइडर</strong> पर इतना निर्भर रहना चाहिए?</li>
+<li>क्या एयरलाइंस और बैंकों के पास <strong>बैकअप सिस्टम</strong> होने चाहिए?</li>
+<li>क्या सरकार को <strong>डिजिटल इंफ्रास्ट्रक्चर रेजिलिएंसी</strong> के लिए नए नियम बनाने चाहिए?</li>
+</ul>
+<hr>
+<h2>यात्रियों के लिए जरूरी जानकारी</h2>
+<p>अगर आपकी IndiGo उड़ान आज प्रभावित हुई है, तो:</p>
+<p>✅ <strong>IndiGo की वेबसाइट</strong> (<a href="http://www.goindigo.in/" target="_blank" rel="noopener" class="font-bold bg-gray-warm-1 rounded-md py-0.5 px-1.5 no-underline">www.goindigo.in</a>) पर फ्लाइट स्टेटस चेक करें ✅ <strong>पूरा रिफंड</strong> या <strong>मुफ्त री-शेड्यूलिंग</strong> के लिए ऐप पर अनुरोध करें ✅ <strong>नागरिक उड्डयन मंत्रालय हेल्पलाइन</strong> से संपर्क करें ✅ एयरपोर्ट जाने से पहले <strong>फ्लाइट कन्फर्म</strong> जरूर करें</p>
+<hr>
+<h2>निष्कर्ष डिजिटल दुनिया की कमजोर नींव</h2>
+<p>14 दिसंबर 2026 का यह 'टेक ब्लैक मंडे' हमें एक बड़ा सबक देता है। <strong>Microsoft Azure</strong> और <strong>Meta</strong> जैसी दिग्गज कंपनियों की सेवाएं जब एक ही दिन ठप होती हैं, तो इसका असर सिर्फ मोबाइल स्क्रीन तक सीमित नहीं रहता बल्कि <strong>हवाई यात्रा, बैंकिंग, संचार और रोजमर्रा की जिंदगी</strong> पर पड़ता है।</p>
+<p>यह वक्त है कि सरकारें, कंपनियां और आम नागरिक सभी <strong>डिजिटल निर्भरता के जोखिम</strong> को गंभीरता से लें और मजबूत <strong>बैकअप सिस्टम</strong> तैयार करें।</p>
+<blockquote>
+<p><strong>📲 इस खबर को अपने दोस्तों और परिवार के साथ शेयर करें। अगर आपकी उड़ान प्रभावित हुई है, तो नीचे कमेंट में बताएं।</strong></p>
+</blockquote>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>WhatsApp SIM बाइंडिंग नियम: 31 दिसंबर की डेडलाइन, सरकार का पलटवार और आपके फोन पर क्या होगा असर</title>
         <author>
@@ -1494,179 +1654,6 @@
 <p>सबका एक ही सवाल है — <strong>आज रात T37 घर वापस आएगा?<br><br></strong></p>
 <p><strong>स्रोत:</strong> The Hindu, The Guardian, The News Minute, NDTV, AP, Indian Express, AFP <strong>📅 अपडेट:</strong> 11 दिसंबर 2026, दोपहर 1:30 बजे IST</p>
 <p> </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>क्या सुप्रिया सुले बनेंगी महाराष्ट्र की पहली महिला मुख्यमंत्री? सिर्फ 10 MLA, फिर भी CM की माँग, BJP ने किया साफ इनकार</title>
-        <author>
-            <name>Sayyed Moinuddin</name>
-        </author>
-        <link href="https://elaannews.in/kya-supriya-sule-banengi-maharashtra-ki-pahali-mukhyamantri/"/>
-        <id>https://elaannews.in/kya-supriya-sule-banengi-maharashtra-ki-pahali-mukhyamantri/</id>
-        <media:content url="https://elaannews.in/media/posts/159/20261114073L-1.jpg" medium="image" />
-            <category term="विशेष"/>
-            <category term="महाराष्ट्र"/>
-            <category term="भारत"/>
-
-        <updated>२०२६-१२-११T१२:०१:४०+०५:३०</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://elaannews.in/media/posts/159/20261114073L-1.jpg" alt="सुप्रिया सुले" />
-                    महाराष्ट्र की राजनीति में भूचाल - सुप्रिया सुले CM बनेंगी या यह सिर्फ सौदेबाज़ी है? महाराष्ट्र की राजनीति में इन दिनों एक ऐसा सवाल गूंज रहा है जिसने पूरे राज्य को हिला दिया है - क्या सुप्रिया सुले महाराष्ट्र की पहली महिला मुख्यमंत्री बनेंगी? NCP(SP)&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://elaannews.in/media/posts/159/20261114073L-1.jpg" class="type:primaryImage" alt="सुप्रिया सुले" /></p>
-                <h3>महाराष्ट्र की राजनीति में भूचाल - सुप्रिया सुले CM बनेंगी या यह सिर्फ सौदेबाज़ी है?</h3>
-<p>महाराष्ट्र की राजनीति में इन दिनों एक ऐसा सवाल गूंज रहा है जिसने पूरे राज्य को हिला दिया है - <strong>क्या सुप्रिया सुले महाराष्ट्र की पहली महिला मुख्यमंत्री बनेंगी?</strong> NCP(SP) के एक सांसद ने BJP से "बड़ा दिल दिखाने" की अपील की, और देखते ही देखते यह माँग पूरे राज्य की राजनीति का केंद्र बन गई।</p>
-<p>लेकिन हकीकत यह है कि NCP(SP) के पास विधानसभा में महज़ <strong>10 MLA</strong> हैं - और 288 सीटों वाली महाराष्ट्र विधानसभा में बहुमत के लिए <strong>145 सीटें</strong> चाहिए। तो फिर यह माँग क्यों उठी? क्या यह सच में CM पद की दावेदारी है, या फिर BJP के साथ सौदेबाज़ी का एक राजनीतिक दाँव?</p>
-<hr>
-<h2>पूरा मामला क्या है? - Delimitation Bill से शुरू हुई कहानी</h2>
-<p>यह पूरा विवाद शुरू हुआ <strong>Delimitation Bill</strong> से। दिसंबर 2026 की शुरुआत में केंद्र सरकार ने लोकसभा में <strong>परिसीमन और महिला आरक्षण से जुड़ा संविधान संशोधन विधेयक</strong> पेश किया। INDIA गठबंधन के अधिकांश दलों ने इसका विरोध किया - लेकिन <strong>Sharad Pawar की NCP(SP)</strong> ने अपने INDIA ब्लॉक के साथियों - Congress और Shiv Sena (UBT) - से अलग होकर इस बिल का <strong>समर्थन</strong> कर दिया।</p>
-<p>Baramati सांसद और NCP(SP) की कार्यकारी राष्ट्रीय अध्यक्ष <strong>सुप्रिया सुले</strong> ने लोकसभा में पार्टी का रुख स्पष्ट करते हुए बिल के पक्ष में वोट दिया। उन्होंने कहा - <em>"हमने महिलाओं के हित में यह फैसला किया। यह देश के लिए है, किसी पार्टी के लिए नहीं।"</em></p>
-<p>इस एक फैसले ने महाराष्ट्र की राजनीति को पूरी तरह बदल दिया।</p>
-<hr>
-<h2>कौन हैं सुप्रिया सुले? - एक परिचय</h2>
-<p><strong>सुप्रिया सुले</strong> का जन्म 30 जून 1969 को पुणे में हुआ। वे महाराष्ट्र के सबसे बड़े राजनेताओं में से एक <strong>Sharad Pawar</strong> की इकलौती बेटी हैं। मुंबई के Jai Hind College से <strong>Microbiology में B.Sc.</strong> करने के बाद उन्होंने राजनीति में कदम रखा।</p>
-<h3>राजनीतिक सफर</h3>
-<ul>
-<li><strong>2009 से अब तक:</strong> बारामती लोकसभा सीट से <strong>चार बार</strong> सांसद</li>
-<li><strong>2014 से:</strong> लोकसभा में NCP की नेता</li>
-<li><strong>2023 से:</strong> NCP(SP) की <strong>कार्यकारी राष्ट्रीय अध्यक्ष</strong></li>
-<li>महिला सशक्तिकरण, शिक्षा और ग्रामीण विकास की मुखर समर्थक</li>
-<li>संसद में अपनी तीखी और तर्कपूर्ण बहस के लिए जानी जाती हैं</li>
-</ul>
-<p>सुप्रिया सुले को महाराष्ट्र की राजनीति में एक <strong>स्वतंत्र और मज़बूत आवाज़</strong> के रूप में देखा जाता है। उनके पति <strong>Sadanand Sule</strong> एक व्यवसायी हैं।</p>
-<hr>
-<h2>CM की माँग कैसे उठी? - Mohite-Patil का बड़ा बयान</h2>
-<p>Delimitation Bill के समर्थन के बाद NCP(SP) के सांसद <strong>Dhairyasheel Mohite-Patil</strong> ने सोलापुर में पत्रकारों से बात करते हुए एक बड़ा बयान दिया जिसने पूरे महाराष्ट्र में हलचल मचा दी।</p>
-<p>उन्होंने कहा -</p>
-<blockquote>
-<p><em>"हमने BJP के Delimitation Bill का दिल से समर्थन किया। अब BJP की बारी है कि वो बड़ा दिल दिखाए और सुप्रिया ताई को महाराष्ट्र की पहली महिला मुख्यमंत्री बनाए। अगर तीन सांसदों वाली पार्टी का नेता प्रधानमंत्री बन सकता है, तो 10 MLA के साथ सुप्रिया ताई CM क्यों नहीं बन सकतीं?"</em></p>
-</blockquote>
-<p>उनका यह बयान तुरंत वायरल हो गया। उन्होंने पूर्व प्रधानमंत्री <strong>IK Gujral</strong> का उदाहरण देते हुए कहा कि संख्या से बड़ा होता है राजनीतिक समर्थन।</p>
-<hr>
-<h2>महायुति में हलचल - Shinde Sena और Sunetra NCP की बेचैनी</h2>
-<p>NCP(SP) के BJP के करीब आने की खबरों ने <strong>महायुति गठबंधन</strong> के भीतर ही बेचैनी पैदा कर दी है।</p>
-<h3>Eknath Shinde की चिंता</h3>
-<p>उपमुख्यमंत्री <strong>Eknath Shinde</strong> को इस बात की जानकारी नहीं दी गई कि NCP(SP) को गठबंधन में लाने की बातचीत हो रही है। सूत्रों के अनुसार वे इस पूरे घटनाक्रम से <strong>नाराज़</strong> हैं और उन्होंने कई कैबिनेट बैठकें भी छोड़ी हैं।</p>
-<h3>Sunetra Pawar की NCP की परेशानी</h3>
-<p><strong>Ajit Pawar</strong> के निधन के बाद उनकी पत्नी <strong>Sunetra Pawar</strong> की NCP पहले से ही कमज़ोर है। अगर Sharad Pawar की NCP(SP) भी महायुति में आ जाए, तो दोनों NCP गुटों के बीच <strong>मंत्रालयों की लड़ाई</strong> और तेज़ हो जाएगी।</p>
-<p>महायुति में अभी सीटों का हाल यह है:</p>
-<div class="flex flex-col w-full overflow-hidden rounded-lg border border-gray-warm-4">
-<div class="flex flex-col flex-1 min-h-0 relative" dir="ltr">
-<div class="flex-1 w-full min-h-0" data-radix-scroll-area-viewport="">
-<div>
-<table class="w-full my-0">
-<thead>
-<tr class="group">
-<th class="py-2.5 px-4 border-r last:border-r-0 border-b border-gray-warm-4 text-sm text-left">पार्टी</th>
-<th class="py-2.5 px-4 border-r last:border-r-0 border-b border-gray-warm-4 text-sm text-left">विधानसभा सीटें</th>
-</tr>
-</thead>
-<tbody>
-<tr class="group">
-<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">BJP</td>
-<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">132</td>
-</tr>
-<tr class="group">
-<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">Shinde Sena</td>
-<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">57</td>
-</tr>
-<tr class="group">
-<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">Ajit NCP</td>
-<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm">41</td>
-</tr>
-<tr class="group">
-<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm"><strong>NCP(SP)</strong></td>
-<td class="py-2 px-4 border-r last:border-r-0 border-b group-last:border-b-0 border-gray-warm-4 text-sm"><strong>10</strong></td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-<hr>
-<h2>Fadnavis का जवाब - "कोई प्रस्ताव नहीं आया"</h2>
-<p>मुख्यमंत्री <strong>Devendra Fadnavis</strong> ने नागपुर में पत्रकारों से बात करते हुए इस पूरे विवाद पर सधा हुआ जवाब दिया।</p>
-<p>उन्होंने कहा -</p>
-<blockquote>
-<p><em>"तीनों पार्टियाँ मिलकर अच्छा काम कर रही हैं। अभी तक हमारे पास कोई प्रस्ताव नहीं आया है। अगर कोई प्रस्ताव आएगा, तो हम तीनों मिलकर विचार करेंगे।"</em></p>
-</blockquote>
-<p>Fadnavis ने यह भी कहा कि उनकी Sharad Pawar से अस्पताल में मुलाकात हुई थी, लेकिन कोई राजनीतिक चर्चा नहीं हुई। उन्होंने Pawar की सेहत में सुधार की बात कही।</p>
-<p>Fadnavis ने CM बदलने की अटकलों को <strong>"ज्योतिषियों की पतंगबाज़ी"</strong> कहकर खारिज किया।</p>
-<hr>
-<h2>Praful Patel का दो टूक जवाब - "फडणवीस की जगह कोई नहीं ले सकता"</h2>
-<p>NCP के वरिष्ठ नेता <strong>Praful Patel</strong> ने सबसे सीधा और स्पष्ट जवाब दिया। उन्होंने कहा -</p>
-<blockquote>
-<p><em>"CM बदलने की बात में कोई सच्चाई नहीं है। Devendra Fadnavis महाराष्ट्र के मुख्यमंत्री हैं और रहेंगे। उनकी जगह कोई नहीं ले सकता।"</em></p>
-</blockquote>
-<p>Patel ने Fadnavis से Vidhan Bhavan में मुलाकात भी की - दोनों दिल्ली से एक साथ उड़ान भरकर नागपुर आए थे। इस मुलाकात को राजनीतिक संकेत के रूप में देखा जा रहा है।</p>
-<hr>
-<h2>विपक्ष की प्रतिक्रिया - Sanjay Raut का तंज़, Rohit Pawar का इस्तीफा</h2>
-<h3>Sanjay Raut का BJP को चुनौती</h3>
-<p>Shiv Sena (UBT) के नेता <strong>Sanjay Raut</strong> ने BJP को ललकारते हुए कहा -</p>
-<blockquote>
-<p><em>"अगर Amit Shah ने NCP(SP) को 7 वोटों के बदले Supriya Sule को CM बनाने का वादा किया है, तो उन्हें यह वादा निभाना चाहिए। हमारी पूर्व सहयोगी CM बनें - हम स्वागत करेंगे।"</em></p>
-</blockquote>
-<h3>Rohit Pawar का इस्तीफा - पार्टी में बड़ी दरार</h3>
-<p>Sharad Pawar के पड़पोते और NCP(SP) MLA <strong>Rohit Pawar</strong> ने Delimitation Bill के समर्थन के विरोध में पार्टी के सभी पदों से <strong>इस्तीफा</strong> दे दिया। उनके साथ <strong>30 से अधिक</strong> पार्टी कार्यकर्ताओं और पदाधिकारियों ने भी इस्तीफा दिया।</p>
-<p>Rohit Pawar ने कहा -</p>
-<blockquote>
-<p><em>"यह फैसला लोकतंत्र और संविधान के खिलाफ है। मैं इसका समर्थन नहीं कर सकता।"</em></p>
-</blockquote>
-<p>उन्होंने यह भी आरोप लगाया कि सांसदों को बिल के पक्ष में वोट करने के लिए <strong>₹90-130 करोड़</strong> दिए गए - हालाँकि पार्टी ने इसे सिरे से नकार दिया।</p>
-<hr>
-<h2>MVA में टूट - Congress और Uddhav Sena नाराज़</h2>
-<p>NCP(SP) के इस कदम से <strong>Maha Vikas Aghadi (MVA)</strong> में गहरी दरार आ गई है।</p>
-<ul>
-<li><strong>Congress</strong> के नेता <strong>Nana Patole</strong> ने कहा - <em>"यह MVA के साथ विश्वासघात है।"</em></li>
-<li><strong>Uddhav Sena</strong> ने NCP(SP) को INDIA ब्लॉक से बाहर करने की माँग की।</li>
-<li>Congress ने NCP(SP) नेताओं के पोस्टर फाड़े - जिस पर Fadnavis ने कहा - <em>"Pawar साहब ने 50 साल Congress को बचाया, और Congress ने उनके पोस्टर फाड़े।"</em></li>
-</ul>
-<p>NCP(SP) के वरिष्ठ नेता <strong>Jayant Patil</strong> ने हालाँकि कहा कि पार्टी अभी भी MVA में है और Delimitation Bill का समर्थन पार्टी की विचारधारा के आधार पर किया गया था।</p>
-<hr>
-<h2>क्या सच में CM बन सकती हैं सुप्रिया सुले? - संख्याओं का गणित</h2>
-<p>राजनीतिक विश्लेषकों का मानना है कि यह माँग <strong>व्यावहारिक रूप से असंभव</strong> है - कम से कम अभी के लिए।</p>
-<p><strong>क्यों नहीं बन सकतीं CM?</strong></p>
-<ul>
-<li>NCP(SP) के पास सिर्फ <strong>10 MLA</strong> हैं</li>
-<li>BJP के पास <strong>132 MLA</strong> हैं - वो अपना CM क्यों छोड़ेगी?</li>
-<li>Fadnavis BJP के सबसे मज़बूत नेता हैं - उन्हें हटाना BJP के लिए आत्मघाती होगा</li>
-<li>Shinde Sena और Sunetra NCP भी इसका विरोध करेंगी</li>
-</ul>
-<p><strong>तो फिर यह माँग क्यों?</strong> राजनीतिक विश्लेषकों के अनुसार यह माँग दरअसल <strong>सौदेबाज़ी का हथियार</strong> है। NCP(SP) चाहती है:</p>
-<ul>
-<li>केंद्र में <strong>कैबिनेट मंत्री पद</strong> (Agriculture या Education)</li>
-<li>महाराष्ट्र सरकार में <strong>2-3 मंत्री पद</strong></li>
-<li>Supriya Sule के लिए <strong>बड़ा और प्रतिष्ठित पोर्टफोलियो</strong></li>
-</ul>
-<p>Telegraph India के अनुसार - <em>"Supriya Sule के CM बनने की संभावना अभी बेहद कम है। यह माँग BJP से बड़े पोर्टफोलियो हासिल करने की रणनीति है।"</em></p>
-<hr>
-<h2>Supriya Sule का खुद क्या कहना है?</h2>
-<p>दिलचस्प बात यह है कि <strong>सुप्रिया सुले</strong> खुद इस पूरे विवाद से दूरी बनाए हुई हैं। उन्होंने CM पद की माँग पर कोई सीधी प्रतिक्रिया नहीं दी।</p>
-<p>Delimitation Bill के समर्थन पर उन्होंने कहा -</p>
-<blockquote>
-<p><em>"हमने यह बिल महिलाओं के हित में समर्थन किया। हमने तीन शर्तें रखी थीं - 50% फॉर्मूला, 25 साल की फ्रीज़ और अन्य। सरकार ने इन्हें माना, इसलिए हमने समर्थन दिया।"</em></p>
-</blockquote>
-<p>उन्होंने यह भी कहा कि NCP(SP) अभी भी INDIA ब्लॉक का हिस्सा है।</p>
-<hr>
-<h2>आगे क्या होगा? - तीन संभावित परिदृश्य</h2>
-<h3>परिदृश्य 1: NCP(SP) महायुति में शामिल हो जाए</h3>
-<p>अगर Sharad Pawar की पार्टी BJP के नेतृत्व वाले NDA में शामिल होती है, तो Supriya Sule को <strong>केंद्रीय कैबिनेट</strong> में जगह मिल सकती है। CM पद मिलना लगभग असंभव है।</p>
-<h3>परिदृश्य 2: NCP(SP) MVA में रहे</h3>
-<p>अगर पार्टी INDIA ब्लॉक में रहती है, तो यह पूरा विवाद एक <strong>राजनीतिक दाँव</strong> साबित होगा जो BJP से रियायतें लेने के लिए खेला गया।</p>
-<h3>परिदृश्य 3: पार्टी में और टूट</h3>
-<p>Rohit Pawar जैसे नेताओं के इस्तीफे से पार्टी में <strong>और विभाजन</strong> हो सकता है। अगर Sharad Pawar की सेहत ठीक नहीं रही, तो पार्टी का भविष्य अनिश्चित है।</p>
-<hr>
-<h2>निष्कर्ष - राजनीति का असली खेल</h2>
-<p>महाराष्ट्र की राजनीति में यह पूरा घटनाक्रम एक बात साफ करता है - <strong>Delimitation Bill का समर्थन NCP(SP) की एक बड़ी राजनीतिक चाल थी।</strong> CM पद की माँग चाहे पूरी हो या न हो, इस एक कदम से Sharad Pawar की पार्टी ने खुद को <strong>सत्ता के केंद्र</strong> में ला खड़ा किया है।</p>
-<p>Supriya Sule - जो अब तक एक <strong>संसदीय नेता</strong> के रूप में जानी जाती थीं - अब महाराष्ट्र की सबसे चर्चित राजनीतिक हस्ती बन गई हैं। चाहे वो CM बनें या न बनें, उनका <strong>राजनीतिक कद</strong> इस पूरे विवाद के बाद निश्चित रूप से बढ़ा है।</p>
-<p>जैसा कि Sanjay Raut ने कहा - <em>"क्या बेहतर होगा कि हमारी पूर्व सहयोगी CM बनें? हम स्वागत करेंगे।"</em> - यह बयान बताता है कि महाराष्ट्र की राजनीति में अभी और नाटक बाकी है।</p>
-<p><strong>क्या आप सोचते हैं कि सुप्रिया सुले महाराष्ट्र की पहली महिला CM बन सकती हैं? नीचे कमेंट में बताएं।</strong></p>
             ]]>
         </content>
     </entry>
