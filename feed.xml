@@ -3,7 +3,7 @@
     <title>Elaan News</title>
     <link href="https://elaannews.in/feed.xml" rel="self" />
     <link href="https://elaannews.in" />
-    <updated>२०२७-०१-०१T१२:४२:४२+०५:३०</updated>
+    <updated>२०२७-०१-०१T१२:४७:१०+०५:३०</updated>
     <author>
         <name>Sayyed Moinuddin</name>
     </author>
@@ -16,7 +16,7 @@
         </author>
         <link href="https://elaannews.in/upi-se-500-tk-kaa-pementt-kren-aur-sms-bhuul-jaaen-rbi-kaa-nyaa-niym-aaj-se-laaguu/"/>
         <id>https://elaannews.in/upi-se-500-tk-kaa-pementt-kren-aur-sms-bhuul-jaaen-rbi-kaa-nyaa-niym-aaj-se-laaguu/</id>
-        <media:content url="https://elaannews.in/media/posts/194/upi.webp" medium="image" />
+        <media:content url="https://elaannews.in/media/posts/194/upi-compressed.webp" medium="image" />
             <category term="व्यापार"/>
             <category term="राजनीति"/>
             <category term="भारत"/>
@@ -24,13 +24,13 @@
         <updated>२०२७-०१-०१T१२:४२:४२+०५:३०</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://elaannews.in/media/posts/194/upi.webp" alt="— RBI का नया नियम आज से लागू!" />
+                        <img src="https://elaannews.in/media/posts/194/upi-compressed.webp" alt="— RBI का नया नियम आज से लागू!" />
                     🔖 एक छोटी सी बात जो आपकी जेब से जुड़ी है सोचिए — आप सुबह चाय की दुकान पर ₹20 का UPI पेमेंट करते हैं। फिर ऑटो वाले को ₹80 देते हैं। दोपहर में ₹150 की सब्जी खरीदते हैं। और हर बार मोबाइल पर एक&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://elaannews.in/media/posts/194/upi.webp" class="type:primaryImage" alt="— RBI का नया नियम आज से लागू!" /></p>
+                    <p><img src="https://elaannews.in/media/posts/194/upi-compressed.webp" class="type:primaryImage" alt="— RBI का नया नियम आज से लागू!" /></p>
                 <h2>🔖 एक छोटी सी बात जो आपकी जेब से जुड़ी है</h2>
 <p>सोचिए — आप सुबह चाय की दुकान पर ₹20 का UPI पेमेंट करते हैं। फिर ऑटो वाले को ₹80 देते हैं। दोपहर में ₹150 की सब्जी खरीदते हैं। और हर बार मोबाइल पर एक SMS आता है — <em>"आपके खाते से ₹XX काटे गए।"</em></p>
 <p>यह SMS सिर्फ एक मैसेज नहीं था। यह एक तरह का भरोसा था — कि पैसे सही जगह गए, खाता सुरक्षित है।</p>
